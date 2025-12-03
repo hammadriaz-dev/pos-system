@@ -1,0 +1,6 @@
+{
+    "Core": true,
+    "Admin": true,
+    "Controller": true,
+    "UserController": true
+}
